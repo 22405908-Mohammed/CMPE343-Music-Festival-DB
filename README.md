@@ -12,9 +12,9 @@ A relational database project built for **CMPE343 (Database Management Systems)*
 
 | Name | Student ID | Assigned Tables / Role | Queries |
 | :--- | :---: | :--- | :---: |
-| **Khalid Elbltagy** | 22305791 | `Festival`, `Venue` & ER Diagram | Q1–Q3 |
+| **Khalid Elbltagy** | 22305791 | `Festival`, `Venue`, Schema Review & ER Diagram | Q1–Q3 |
 | **Musab Elfaki** | 22319681 | `Artist`, `Performance` | Q4–Q6 |
-| **Kamel Shaat** | 22209186 | `Customer`, `Booking`, Schema Review & DML (`INSERT`/`UPDATE`/`DELETE`) | Q7–Q9 |
+| **Kamel Shaat** | 22209186 | `Customer`, `Booking` & DML (`INSERT`/`UPDATE`/`DELETE`) | Q7–Q9 |
 | **Ahmed Ghanam** | 22306935 | `Ticket`, `Payment` | Q10–Q12 |
 | **Mohammed Al Otafi** | 22405908 | Integration, Railway/HeidiSQL Setup, GitHub, Screenshots, PowerPoint & Final Report | Q13–Q18 |
 
